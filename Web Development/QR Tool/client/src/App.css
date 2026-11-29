@@ -43,9 +43,9 @@ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
 .gen-left, .gen-right {
     padding: 20px;
-    border: 1px solid lightgray;
+    border: 2px solid lightgray;
     border-radius: 5px;
-    box-shadow: 1px 1px 4px rgba(211, 211, 211, 0.575);
+    box-shadow: 2px 2px 4px rgba(211, 211, 211, 0.575);
 }
 
 .box-titles {
@@ -85,6 +85,49 @@ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 10px;
     padding: 10px;
     width: 85%;
+}
+
+.color-grid{
+    margin: 5px;
+    display: flex;
+}
+
+.colors {
+    height: 30px;
+}
+
+.black {
+    accent-color: black;
+    
+}
+
+.brown {
+    accent-color: brown;
+}
+
+.red {
+    accent-color: red;
+}
+
+.green {
+    accent-color: green;
+}
+
+.blue {
+    accent-color: blue;
+}
+
+.generate-btn-box {
+    display: flex;
+    justify-content: center;
+    align-items:end;
+}
+
+.gen-qr-btn {
+    margin: 10px;
+    padding: 5px;
+    width: 50%;
+    font-size: large;
 }
 
 .output-box {

@@ -22,16 +22,24 @@ function App() {
               </div>
 
               <div className="box-body">
-                <img src="/qr-code-generator.png" alt="hero section"/>
+                <img src="/qr-code-generator.png" alt="hero section" />
 
                 <label>Enter Your Content:</label>
-                <br/>
-                <input placeholder="Enter your text, links, etc..."/>
-              
-               <label>Customize QR:</label>
-               <div className="color-grid">
-                
-               </div>
+                <br />
+                <input placeholder="Enter your text, links, etc..." />
+
+                <label>Customize QR:</label>
+                <div className="color-grid">
+                  <input type="radio" className="colors black" />
+                  <input type="radio" className="colors brown" />
+                  <input type="radio" className="colors green" />
+                  <input type="radio" className="colors red" />
+                  <input type="radio" className="colors blue" />
+                </div>
+
+                <div className="generate-btn-box">
+                  <button className="gen-qr-btn">Generate QR Code</button>
+                </div>
               </div>
             </div>
             <div className="gen-right">
@@ -41,7 +49,7 @@ function App() {
               </div>
 
               <div className="box-body">
-               <img src="/create-section-hero.jpg" alt="hero section"/>
+                <img src="/create-section-hero.jpg" alt="hero section" />
               </div>
             </div>
           </div>
