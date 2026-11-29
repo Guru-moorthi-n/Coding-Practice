@@ -11,18 +11,28 @@ function App() {
       <div className="body-container">
         <div className="qr-code-generator">
           <div className="genarator-title">
-            <h2>Create QR Code:</h2>
+            <h2>Create and Scan QR Code:</h2>
           </div>
 
           <div className="genarator-div">
             <div className="gen-left">
-              <div className="add-content">
+              <div className="box-titles">
                 <img src="/number-1.png" alt="number-1" className="numbers" />
-                <h2>Add Content</h2>
+                <h2>Create QR Code</h2>
               </div>
-              <div></div>
+
+              <div className="box-body"></div>
             </div>
-            <div className="gen-right">2</div>
+            <div className="gen-right">
+              <div className="box-titles">
+                <img src="/number-2.png" alt="number-2" className="numbers" />
+                <h2>Scan QR Code</h2>
+              </div>
+
+              <div className="box-body">
+               
+              </div>
+            </div>
           </div>
         </div>
 

@@ -48,19 +48,28 @@ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     box-shadow: 1px 1px 4px rgba(211, 211, 211, 0.575);
 }
 
-.add-content {
+.box-titles {
     display: flex;
     justify-content: left;
     align-items: center;
     gap: 10px;
+
+    padding-bottom: 10px;
+    border-bottom: 1px solid darkgray;
 }
 
 .numbers{
-    width: 35px;
+    width: 30px;
 }
 
-.add-content h2 {
+.box-titles h2 {
     font-weight: 600;
+}
+
+.box-body {
+    margin: 10px;
+    background-color: lightcoral;
+    height: 90%;
 }
 
 .output-box {
