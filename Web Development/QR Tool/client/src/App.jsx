@@ -21,7 +21,18 @@ function App() {
                 <h2>Create QR Code</h2>
               </div>
 
-              <div className="box-body"></div>
+              <div className="box-body">
+                <img src="/qr-code-generator.png" alt="hero section"/>
+
+                <label>Enter Your Content:</label>
+                <br/>
+                <input placeholder="Enter your text, links, etc..."/>
+              
+               <label>Customize QR:</label>
+               <div className="color-grid">
+                
+               </div>
+              </div>
             </div>
             <div className="gen-right">
               <div className="box-titles">
@@ -30,7 +41,7 @@ function App() {
               </div>
 
               <div className="box-body">
-               
+               <img src="/create-section-hero.jpg" alt="hero section"/>
               </div>
             </div>
           </div>
