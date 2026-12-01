@@ -30,11 +30,26 @@ function App() {
 
                 <label>Customize QR:</label>
                 <div className="color-grid">
-                  <input type="radio" className="colors black" />
-                  <input type="radio" className="colors brown" />
-                  <input type="radio" className="colors green" />
-                  <input type="radio" className="colors red" />
-                  <input type="radio" className="colors blue" />
+                  <label>
+                    <input type="radio" className="colors black" />
+                    Black
+                  </label>
+                  <label>
+                    <input type="radio" className="colors brown" />
+                    Brown
+                  </label>
+                  <label>
+                    <input type="radio" className="colors green" />
+                    Green
+                  </label>
+                  <label>
+                    <input type="radio" className="colors red" />
+                    Red
+                  </label>
+                  <label>
+                    <input type="radio" className="colors blue" />
+                    Blue
+                  </label>
                 </div>
 
                 <div className="generate-btn-box">
@@ -50,6 +65,32 @@ function App() {
 
               <div className="box-body">
                 <img src="/create-section-hero.jpg" alt="hero section" />
+
+                <label>Upload QR image:</label>
+                <br />
+                <div className="upload-box">
+                  <button className="upload-btn">
+                    Click to Upload QR Image{" "}
+                    <i class="fa fa-upload" aria-hidden="true"></i>
+                  </button>
+
+                  <div className="progress-bar">
+                    <lable>Uploading:</lable>
+                    <progress id="file" value="32" max="100">
+                      32%
+                    </progress>
+                  </div>
+
+                  <p>or</p>
+                  <button className="camera-btn">
+                    Scan with Camera
+                    <i class="fa fa-camera" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div className="scan-qr-btn-box">
+                  <button className="scan-qr-btn">Scan QR Code</button>
+                </div>
               </div>
             </div>
           </div>
