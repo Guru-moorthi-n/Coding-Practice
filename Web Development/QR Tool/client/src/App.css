@@ -192,11 +192,86 @@
 }
 
 .output-body {
-    padding: 20px;
-    margin: 20px;
+    padding: 10px;
+    margin: 10px;
     border: 4px solid lightgray;
     border-radius: 5px;
     box-shadow: 1px 1px 4px rgba(211, 211, 211, 0.575);
 
+    height: 85%;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 2fr 1.5fr;
+    gap: 10px;
+}
+
+.create-qr-output {
+    border: 1px solid black;
+
+}
+
+.create-qr-output h3{
+    text-align: center;
+    margin: 5px 5px 0 5px;
+} 
+
+.create-qr-output p {
+    text-align: center;
+    margin-top: 25%;
+}
+
+.output-qr-img-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.QR-code {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+    margin: 10px;
+}
+
+.QR-right-side {
+    width: 35%;
+   display:grid;
+   grid-template-columns: 1fr;
+   gap: 10px;
+}
+
+.QR-right-side select {
+    padding: 10px;
+    font-size: medium;
+    margin-right: 5px;
+}
+
+.QR-right-side button {
+    padding: 5px;
+    margin-right: 5px;
+    font-weight: 600;
+    background-color: lightgreen;
+}
+
+.scan-qr-output{
+    border: 1px solid black;
+
+}
+
+.scan-qr-output h3 {
+    text-align: center;
+    margin: 5px 5px 0 5px;
+}
+
+.output-scanned-qr-container {
     height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+
+.output-scanned-qr-container p{
+    margin: 10px;
+    text-align: center;
 }

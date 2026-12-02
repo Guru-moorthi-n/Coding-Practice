@@ -100,7 +100,45 @@ function App() {
           <div className="genarator-title">
             <h2>Output</h2>
           </div>
-          <div className="output-body"></div>
+          <div className="output-body">
+            <div className="create-qr-output">
+              <h3>
+                {"("}1{") "}Generated QR Image:
+              </h3>
+              {true && (
+                <div className="output-qr-img-container">
+                  <img className="QR-code" src="/sample-qr.png" alt="qr-code" />
+
+                  <div className="QR-right-side">
+                    <select className="">
+                      <option>32px</option>
+                      <option>64px</option>
+                      <option>128px</option>
+                    </select>
+
+                    <select className="img-format">
+                      <option>PNG</option>
+                      <option>JPG</option>
+                      <option>PDF</option>
+                    </select>
+
+                    <button>Download QR</button>
+                  </div>
+                </div>
+              )}
+              {false && <p>No QR is available. Please, create one.</p>}
+            </div>
+            <div className="scan-qr-output">
+              <h3>
+                {"("}2{") "}Scanned QR Results:
+              </h3>
+              {false && <p>No scnanned Output. Please scan one.</p>}
+
+              {true && <div className="output-scanned-qr-container">
+                <p>Sample Result Content: jsodijfodsjpf jdsf nsdf.
+                  sdjhfojdshfjdshjkjsdbfjhdshi sjdhfiudsh</p></div>}
+            </div>
+          </div>
         </div>
       </div>
     </div>
