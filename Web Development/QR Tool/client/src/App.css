@@ -211,17 +211,17 @@
 
 }
 
-.create-qr-output h3{
+.create-qr-output h3 {
     text-align: center;
     margin: 5px 5px 0 5px;
-} 
+}
 
 .create-qr-output p {
     text-align: center;
     margin-top: 25%;
 }
 
-.output-qr-img-container{
+.output-qr-img-container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -231,14 +231,14 @@
     width: 60%;
     height: 60%;
     object-fit: contain;
-    margin: 10px;
+    margin: 15px;
 }
 
 .QR-right-side {
     width: 35%;
-   display:grid;
-   grid-template-columns: 1fr;
-   gap: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
 }
 
 .QR-right-side select {
@@ -254,7 +254,7 @@
     background-color: lightgreen;
 }
 
-.scan-qr-output{
+.scan-qr-output {
     border: 1px solid black;
 
 }
@@ -268,10 +268,10 @@
     height: 80%;
     display: flex;
     justify-content: center;
-    align-items: center;   
+    align-items: center;
 }
 
-.output-scanned-qr-container p{
+.output-scanned-qr-container p {
     margin: 10px;
     text-align: center;
 }

@@ -1,8 +1,22 @@
 import "./App.css";
-import React from "react";
+import { React } from "react";
+import ReactDOM from "react-dom";
 import Header from "./Components/Header";
+import QRCode from "react-qr-code";
+import { useState } from "react";
 
 function App() {
+  const [Value, setValue] = useState("");
+  const [QRvisible, setQrVisible] = useState(false);
+
+  const generateQRCodeHandler = () => {
+    if (!Value) {
+      return;
+    }
+
+    setQrVisible(true);
+  };
+
   return (
     <div className="main-container">
       <div className="header-container">
@@ -26,7 +40,14 @@ function App() {
 
                 <label>Enter Your Content:</label>
                 <br />
-                <input placeholder="Enter your text, links, etc..." />
+                <input
+                  placeholder="Enter your text, links, etc..."
+                  type="text"
+                  value={Value}
+                  onChange={(e) => {
+                    setValue(e.target.value);
+                  }}
+                />
 
                 <label>Customize QR:</label>
                 <div className="color-grid">
@@ -53,7 +74,12 @@ function App() {
                 </div>
 
                 <div className="generate-btn-box">
-                  <button className="gen-qr-btn">Generate QR Code</button>
+                  <button
+                    className="gen-qr-btn"
+                    onClick={generateQRCodeHandler}
+                  >
+                    Generate QR Code
+                  </button>
                 </div>
               </div>
             </div>
@@ -105,9 +131,12 @@ function App() {
               <h3>
                 {"("}1{") "}Generated QR Image:
               </h3>
-              {true && (
+              {QRvisible && (
                 <div className="output-qr-img-container">
-                  <img className="QR-code" src="/sample-qr.png" alt="qr-code" />
+                  {QRvisible && 
+                      <QRCode className="QR-code" value={Value}/>
+                  }
+                  {/* <img className="QR-code" src="/sample-qr.png" alt="qr-code" /> */}
 
                   <div className="QR-right-side">
                     <select className="">
@@ -126,7 +155,7 @@ function App() {
                   </div>
                 </div>
               )}
-              {false && <p>No QR is available. Please, create one.</p>}
+              {!QRvisible && <p>No QR is available. Please, create one.</p>}
             </div>
             <div className="scan-qr-output">
               <h3>
@@ -134,9 +163,14 @@ function App() {
               </h3>
               {false && <p>No scnanned Output. Please scan one.</p>}
 
-              {true && <div className="output-scanned-qr-container">
-                <p>Sample Result Content: jsodijfodsjpf jdsf nsdf.
-                  sdjhfojdshfjdshjkjsdbfjhdshi sjdhfiudsh</p></div>}
+              {true && (
+                <div className="output-scanned-qr-container">
+                  <p>
+                    Sample Result Content: jsodijfodsjpf jdsf nsdf.
+                    sdjhfojdshfjdshjkjsdbfjhdshi sjdhfiudsh
+                  </p>
+                </div>
+              )}
             </div>
           </div>
         </div>
