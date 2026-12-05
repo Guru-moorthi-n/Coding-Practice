@@ -71,9 +71,9 @@
     margin: 10px;
     height: 90%;
 
-    display: flex;
+    /* display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: center; */
 }
 
 .box-body img {
