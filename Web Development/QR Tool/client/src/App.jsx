@@ -9,6 +9,9 @@ function App() {
   const [Value, setValue] = useState("");
   const [QRvisible, setQrVisible] = useState(false);
 
+  const [QrFgColor, setQrFgColor] = useState("black");
+  const [QrBgColor, setQrBgColor] = useState("white");
+
   const generateQRCodeHandler = () => {
     if (!Value) {
       return;
@@ -134,7 +137,7 @@ function App() {
               {QRvisible && (
                 <div className="output-qr-img-container">
                   {QRvisible && 
-                      <QRCode className="QR-code" value={Value}/>
+                      <QRCode className="QR-code" fgColor={QrFgColor} bgColor={QrBgColor} value={Value}/>
                   }
                   {/* <img className="QR-code" src="/sample-qr.png" alt="qr-code" /> */}
 
