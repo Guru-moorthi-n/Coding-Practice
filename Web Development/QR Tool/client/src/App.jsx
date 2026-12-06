@@ -1,9 +1,10 @@
 import "./App.css";
-import { React } from "react";
+import { React, use } from "react";
 import ReactDOM from "react-dom";
 import Header from "./Components/Header";
 import QRCode from "react-qr-code";
 import { useState } from "react";
+import Scanner from "./Components/Scanner";
 
 function App() {
   const [Value, setValue] = useState("");
@@ -12,6 +13,8 @@ function App() {
   const [QrFgColor, setQrFgColor] = useState("black");
   const [QrFileFormat, setQrFileFormat] = useState("png");
   const [QrSize, setQrSize] = useState("512px");
+
+  const [QrScannedResult, setQrScannedResult] = useState(null);
 
   const generateQRCodeHandler = () => {
     if (!Value) {
@@ -28,29 +31,29 @@ function App() {
   const formatChangeHandler = (e) => {
     // alert(e.target.value.toLowerCase());
     setQrFileFormat(e.target.value.toLowerCase());
-  }
+  };
 
   const sizeChangeHandler = (e) => {
-   setQrSize(e.target.value);
-  }
+    setQrSize(e.target.value);
+  };
 
   const handleQrDownloader = () => {
-      const svg = document.getElementById("QR-code");
-      const svgData = new XMLSerializer().serializeToString(svg);
-      const canvas = document.createElement("canvas");
-      const ctx = canvas.getContext("2d");
-      const img = new Image();
-      img.onload = () => {
-        canvas.width = img.width;
-        canvas.height = img.height;
-        ctx.drawImage(img, 0, 0);
-        const fileFormat = canvas.toDataURL(`image/${QrFileFormat}`);
-        const downloadLink = document.createElement("a");
-        downloadLink.download = "QR-code";
-        downloadLink.href = `${fileFormat}`;
-        downloadLink.click();
-      };
-      img.src = `data:image/svg+xml;base64,${btoa(svgData)}`;
+    const svg = document.getElementById("QR-code");
+    const svgData = new XMLSerializer().serializeToString(svg);
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d");
+    const img = new Image();
+    img.onload = () => {
+      canvas.width = img.width;
+      canvas.height = img.height;
+      ctx.drawImage(img, 0, 0);
+      const fileFormat = canvas.toDataURL(`image/${QrFileFormat}`);
+      const downloadLink = document.createElement("a");
+      downloadLink.download = "QR-code";
+      downloadLink.href = `${fileFormat}`;
+      downloadLink.click();
+    };
+    img.src = `data:image/svg+xml;base64,${btoa(svgData)}`;
   };
 
   return (
@@ -155,35 +158,7 @@ function App() {
                 <h2>Scan QR Code</h2>
               </div>
 
-              <div className="box-body">
-                <img src="/create-section-hero.jpg" alt="hero section" />
-
-                <label>Upload QR image:</label>
-                <br />
-                <div className="upload-box">
-                  <button className="upload-btn">
-                    Click to Upload QR Image{" "}
-                    <i className="fa fa-upload" aria-hidden="true"></i>
-                  </button>
-
-                  <div className="progress-bar">
-                    <label>Uploading:</label>
-                    <progress id="file" value="32" max="100">
-                      32%
-                    </progress>
-                  </div>
-
-                  <p>or</p>
-                  <button className="camera-btn">
-                    Scan with Camera
-                    <i className="fa fa-camera" aria-hidden="true"></i>
-                  </button>
-                </div>
-
-                <div className="scan-qr-btn-box">
-                  <button className="scan-qr-btn">Scan QR Code</button>
-                </div>
-              </div>
+              <Scanner />
             </div>
           </div>
         </div>
@@ -219,7 +194,10 @@ function App() {
                       <option>64px</option>
                     </select>
 
-                    <select className="img-format" onChange={formatChangeHandler}>
+                    <select
+                      className="img-format"
+                      onChange={formatChangeHandler}
+                    >
                       <option>PNG</option>
                       <option>JPEG</option>
                     </select>
@@ -234,14 +212,14 @@ function App() {
               <h3>
                 {"("}2{") "}Scanned QR Results:
               </h3>
-              {false && <p>No scnanned Output. Please scan one.</p>}
 
-              {true && (
+              {QrScannedResult ? (
                 <div className="output-scanned-qr-container">
-                  <p>
-                    Sample Result Content: jsodijfodsjpf jdsf nsdf.
-                    sdjhfojdshfjdshjkjsdbfjhdshi sjdhfiudsh
-                  </p>
+                  {QrScannedResult}
+                </div>
+              ) : (
+                <div className="output-scanned-qr-container">
+                  <p>No Scanned Result. Please Scan QR to get Result.</p>
                 </div>
               )}
             </div>

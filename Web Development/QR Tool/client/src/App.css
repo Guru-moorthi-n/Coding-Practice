@@ -142,50 +142,6 @@
     font-size: large;
 }
 
-.upload-box {
-    margin: 20px 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-}
-
-.upload-btn {
-    padding: 5px;
-    width: 70%;
-    margin-bottom: 10px;
-}
-
-.progress-bar progress {
-    margin-left: 10px;
-}
-
-.camera-btn {
-    margin: 10px;
-    padding: 5px;
-    width: 70%;
-}
-
-.fa-upload {
-    margin-left: 5px;
-}
-
-.fa-camera {
-    margin-left: 10px;
-}
-
-.scan-qr-btn-box {
-    display: flex;
-    justify-content: center;
-    align-items: end;
-}
-
-.scan-qr-btn {
-    padding: 5px;
-    width: 50%;
-    font-size: large;
-}
-
 .output-box {
     background-color: #EEEEEE;
     padding: 15px 25px;
@@ -274,4 +230,19 @@
 .output-scanned-qr-container p {
     margin: 10px;
     text-align: center;
+}
+
+/* QR Scanner Styles */
+#reader {
+    height: fit-content;
+    margin-top: 5px;
+}
+
+#reader #reader__scan_region img {
+    margin: 0;
+    width: 100px;
+}
+
+#reader img[alt="Info icon"]{
+    display: none;
 }
