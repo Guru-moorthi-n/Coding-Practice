@@ -56,6 +56,10 @@ function App() {
     img.src = `data:image/svg+xml;base64,${btoa(svgData)}`;
   };
 
+  function hangleDataFromChild(data) {
+    setQrScannedResult(data);
+  }
+
   return (
     <div className="main-container">
       <div className="header-container">
@@ -158,7 +162,7 @@ function App() {
                 <h2>Scan QR Code</h2>
               </div>
 
-              <Scanner />
+              <Scanner sendData={hangleDataFromChild} />
             </div>
           </div>
         </div>
