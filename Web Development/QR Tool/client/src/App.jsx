@@ -223,7 +223,7 @@ function App() {
                 </div>
               ) : (
                 <div className="output-scanned-qr-container">
-                  <p>No Scanned Result. Please Scan QR to get Result.</p>
+                  <p>No result found. Please Scan QR to get Result.</p>
                 </div>
               )}
             </div>

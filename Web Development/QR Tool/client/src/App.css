@@ -246,3 +246,9 @@
 #reader img[alt="Info icon"]{
     display: none;
 }
+
+#reader #reader__scan_region #qr-canvas-visible {
+    margin-top: 5px;
+    width: 150px !important; 
+    height: 100px !important;
+}
