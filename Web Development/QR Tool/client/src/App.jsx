@@ -67,9 +67,9 @@ function App() {
       </div>
       <div className="body-container">
         <div className="qr-code-generator">
-          <div className="genarator-title">
+          {/* <div className="genarator-title">
             <h2>Create and Scan QR Code:</h2>
-          </div>
+          </div> */}
 
           <div className="genarator-div">
             <div className="gen-left">
@@ -168,9 +168,9 @@ function App() {
         </div>
 
         <div className="output-box">
-          <div className="genarator-title">
+          {/* <div className="genarator-title">
             <h2>Output</h2>
-          </div>
+          </div> */}
           <div className="output-body">
             <div className="create-qr-output">
               <h3>
@@ -220,6 +220,7 @@ function App() {
               {QrScannedResult ? (
                 <div className="output-scanned-qr-container">
                   {QrScannedResult}
+                  <button className="copy-text-btn">Copy Result</button>
                 </div>
               ) : (
                 <div className="output-scanned-qr-container">

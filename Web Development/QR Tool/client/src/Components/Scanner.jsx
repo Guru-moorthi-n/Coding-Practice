@@ -18,7 +18,7 @@ function Scanner({ sendData }) {
     scanner.render(success, error);
 
     function success(result) {
-      scanner.pause();
+      // scanner.pause();
       setScanResult(result);
     }
 
@@ -51,7 +51,6 @@ function Scanner({ sendData }) {
   return (
     <div className="box-body">
       <img src="/create-section-hero.jpg" alt="hero section" />
-      <br />
       <div id="reader"></div>
       {scanResult && <button onClick={handleScanAgain}>Scan Again</button>}
     </div>
