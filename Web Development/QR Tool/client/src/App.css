@@ -154,7 +154,7 @@
     border-radius: 5px;
     box-shadow: 1px 1px 4px rgba(211, 211, 211, 0.575);
 
-    height: 85%;
+    height: 88%;
 
     display: grid;
     grid-template-columns: 1fr;
@@ -226,6 +226,15 @@
     justify-content:space-evenly;
     align-items: center;
     flex-direction: column;
+}
+
+#link {
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+}
+
+#link::-webkit-scrollbar{
+    display: none;
 }
 
 .output-scanned-qr-container p {

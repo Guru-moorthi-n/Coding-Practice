@@ -60,6 +60,11 @@ function App() {
     setQrScannedResult(data);
   }
 
+  function handleCopyText(){
+    var link = document.getElementById("link")
+    navigator.clipboard.writeText(link.innerHTML);
+  }
+
   return (
     <div className="main-container">
       <div className="header-container">
@@ -219,8 +224,8 @@ function App() {
 
               {QrScannedResult ? (
                 <div className="output-scanned-qr-container">
-                  {QrScannedResult}
-                  <button className="copy-text-btn">Copy Result</button>
+                  <p id="link">{QrScannedResult}</p>
+                  <button className="copy-text-btn" onClick={handleCopyText}>Copy Result</button>
                 </div>
               ) : (
                 <div className="output-scanned-qr-container">
