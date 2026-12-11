@@ -3,7 +3,7 @@ import { React, use } from "react";
 import ReactDOM from "react-dom";
 import Header from "./Components/Header";
 import QRCode from "react-qr-code";
-import { useState } from "react";
+import { useState, useCallback } from "react";
 import Scanner from "./Components/Scanner";
 
 function App() {
@@ -56,13 +56,17 @@ function App() {
     img.src = `data:image/svg+xml;base64,${btoa(svgData)}`;
   };
 
-  function hangleDataFromChild(data) {
+  const hangleDataFromChild = useCallback((data) => {
     setQrScannedResult(data);
+  }, []);
+
+  function handleCopyText() {
+    var link = document.getElementById("link");
+    navigator.clipboard.writeText(link.innerHTML);
   }
 
-  function handleCopyText(){
-    var link = document.getElementById("link")
-    navigator.clipboard.writeText(link.innerHTML);
+  function handleClearText() {
+    setQrScannedResult(null);
   }
 
   return (
@@ -225,7 +229,17 @@ function App() {
               {QrScannedResult ? (
                 <div className="output-scanned-qr-container">
                   <p id="link">{QrScannedResult}</p>
-                  <button className="copy-text-btn" onClick={handleCopyText}>Copy Result</button>
+                  <div className="action-buttons-div">
+                    <button className="copy-text-btn" onClick={handleCopyText}>
+                      Copy Result
+                    </button>
+                    <button
+                      className="clear-text-btn"
+                      onClick={handleClearText}
+                    >
+                      <i className="fa fa-trash-o" aria-hidden="true"></i>
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <div className="output-scanned-qr-container">
@@ -236,6 +250,8 @@ function App() {
           </div>
         </div>
       </div>
+
+      <footer>Developed by Gurumoorthi N</footer>
     </div>
   );
 }

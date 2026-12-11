@@ -43,16 +43,16 @@ function Scanner({ sendData }) {
     sendData(scanResult);
   }, [scanResult, sendData]);
 
-  function handleScanAgain() {
-    setScanResult(null);
-    scannerRef.current?.resume();
-  }
+  // function handleScanAgain() {
+  //   setScanResult(null);
+  //   scannerRef.current?.resume();
+  // }
 
   return (
     <div className="box-body">
       <img src="/create-section-hero.jpg" alt="hero section" />
       <div id="reader"></div>
-      {scanResult && <button onClick={handleScanAgain}>Scan Again</button>}
+      {/* {scanResult && <button onClick={handleScanAgain}>Scan Again</button>} */}
     </div>
   );
 }

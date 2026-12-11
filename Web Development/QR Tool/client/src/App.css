@@ -2,6 +2,7 @@
     padding: 0;
     margin: 0;
     box-sizing: 0;
+    font-family: "poppins", sans-serif;
 }
 
 .main-container {
@@ -9,20 +10,20 @@
 }
 
 .body-container {
-    height: 87vh;
+    height: fit-content;
 
-    background-color: #EEEEEE;
-    border: 1px solid rgba(0, 0, 0, 0.116);
-    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.249);
-    margin: 15px 10px 10px 10px;
-    border-radius: 5px;
+    /* background-color: #FFFFFF; */
+    /* border: 1px solid rgba(0, 0, 0, 0.116); */
+    /* box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.249); */
+    margin: 10px 10px 1px 10px;
+    /* border-radius: 5px; */
 
     display: grid;
     grid-template-columns: 8fr 4fr;
 }
 
 .qr-code-generator {
-    background-color: #EEEEEE;
+    background-color: #FFFFFF;
     padding: 15px 25px;
 }
 
@@ -37,7 +38,7 @@
     grid-template-columns: 6fr 6fr;
     grid-template-rows: 1fr;
 
-    height: 90%;
+    height:fit-content;
     gap: 15px;
 }
 
@@ -47,6 +48,8 @@
     border: 2px solid lightgray;
     border-radius: 5px;
     box-shadow: 2px 2px 4px rgba(211, 211, 211, 0.575);
+
+    height:auto;
 }
 
 .box-titles {
@@ -143,7 +146,7 @@
 }
 
 .output-box {
-    background-color: #EEEEEE;
+    background-color: #FFFFFF;
     padding: 15px 25px;
 }
 
@@ -154,7 +157,7 @@
     border-radius: 5px;
     box-shadow: 1px 1px 4px rgba(211, 211, 211, 0.575);
 
-    height: 88%;
+    height: 85%;
 
     display: grid;
     grid-template-columns: 1fr;
@@ -242,11 +245,22 @@
     text-align: center;
 }
 
+.action-buttons-div {
+    display: flex;
+}
+
 .copy-text-btn {
     padding: 5px;
     margin-right: 5px;
     font-weight: 600;
     background-color: lightskyblue;
+}
+
+.clear-text-btn{
+    padding: 5px;
+    margin-left: 5px;
+    font-weight: 600;
+    color: red;
 }
 
 /* QR Scanner Styles */
@@ -268,4 +282,10 @@
     margin-top: 5px;
     width: 150px !important; 
     height: 100px !important;
+}
+
+footer {
+    font-size:x-small;
+    text-align: center;
+    margin: 2px;
 }

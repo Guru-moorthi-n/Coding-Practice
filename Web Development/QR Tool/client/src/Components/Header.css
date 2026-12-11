@@ -3,14 +3,14 @@
     justify-content: space-between;
     align-items: center;
 
-    margin: 10px 10px;
-    padding: 10px 15px;
+    /* margin: 10px 10px; */
+    padding: 5px 15px;
 
-    border-radius: 5px;
+    /* border-radius: 15px; */
     border: 1px solid rgba(0, 0, 0, 0.116);
-    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.249);
-    background-color: #EEEEEE;
-    color: #071B2B;
+    box-shadow: 2px 2px 12px #E5E5E5;
+    background-color: #FCA311;
+    color: #14213D;
 }
 
 .header-left {
@@ -23,4 +23,9 @@
 .header-left img {
     width: 35px;
     height: 35px;
+}
+
+.header-left h1{
+    font-weight: 600;
+    font-size: x-large;
 }
