@@ -1,6 +1,6 @@
 public class Main{
     public static void main(String[] args) {
-        int nums[] = {6,5,2,8,9,4};
+        int nums[] = {8,6,9,2,4,5};
         int size = nums.length;
 
         System.out.println("Before Sorting:");
