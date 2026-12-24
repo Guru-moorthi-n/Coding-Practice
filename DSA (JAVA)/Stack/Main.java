@@ -4,16 +4,18 @@ public class Main{
 
         nums.push(5);
         nums.push(6);
-        // nums.pop();
+        System.out.println("Poped Item: " + nums.pop());
         nums.push(8);
         nums.push(4);
         nums.push(3); 
-        nums.push(2); 
+        nums.push(2);
+        System.out.println("Last item inserted: " + nums.peek());
 
         nums.printStack();
     }
 }
 
 //Output:
-// Stack Overflow error: inserting at index: 5
-// 5 6 8 4 3 
+// Poped Item: 6
+// Last item inserted: 2
+// 5 8 4 3 2  

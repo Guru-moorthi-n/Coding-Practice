@@ -9,13 +9,29 @@ public class Stack {
     }
 
     public void push(int data){
-        top++;
         if(top<size){
-            arr[top] = data;
+            arr[++top] = data;
         }
         else{
             System.out.println("Stack Overflow error: inserting at index: "+top);
         }
+    }
+
+    public int pop(){
+        if(top>-1){
+            return arr[top--];
+        }
+        else{
+            System.out.println("Stack Underflow error");
+        }
+        return 0;
+    }
+
+    public int peek(){
+        if(top>-1){
+            return arr[top];
+        }
+        return 0;
     }
 
     public void printStack(){
